@@ -13,6 +13,12 @@
     --text-muted: #554B5E;
     --white: #FFFFFF;
     --shadow-soft: 0 12px 30px rgba(30, 22, 38, 0.08);
+
+    /* NOVO: tons de verde para a seção de Biologia e Saúde Ambiental */
+    --env-green: #1F4D3F;        /* Verde floresta profundo (combina com o roxo e o creme) */
+    --env-green-dark: #143329;   /* Verde mais escuro para faixa de números */
+    --env-sage: #E8F0E4;         /* Verde-sálvia claro para o fundo da seção */
+    --env-leaf: #4E9B6B;         /* Verde folha para detalhes */
 }
 
 /* --- RESET E BASE --- */
@@ -62,6 +68,10 @@ a {
 
 .eyebrow-light {
     color: var(--accent-mustard);
+}
+
+.eyebrow-env {
+    color: var(--env-leaf);
 }
 
 /* --- BOTÕES --- */
@@ -267,6 +277,115 @@ a {
 
 .about-copy p:last-child {
     margin-bottom: 0;
+}
+
+/* --- BIOLOGIA E SAÚDE AMBIENTAL (NOVA SEÇÃO) --- */
+.env-section {
+    background-color: var(--env-sage);
+    padding: 84px 0;
+    border-top: 1px solid rgba(31, 77, 63, 0.10);
+}
+
+.env-header {
+    max-width: 720px;
+    margin-bottom: 44px;
+}
+
+.env-heading {
+    font-size: 2.2rem;
+    color: var(--env-green);
+    margin-bottom: 16px;
+}
+
+.env-lead {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.env-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.env-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 28px 24px;
+    box-shadow: var(--shadow-soft);
+    border-top: 4px solid var(--env-leaf);
+}
+
+.env-card:nth-child(2) {
+    border-top-color: var(--accent-mustard);
+}
+
+.env-card:nth-child(3) {
+    border-top-color: var(--accent-coral);
+}
+
+.env-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--env-sage);
+    font-size: 1.35rem;
+    margin-bottom: 16px;
+}
+
+.env-card h3 {
+    font-size: 1.2rem;
+    color: var(--env-green);
+    margin-bottom: 10px;
+}
+
+.env-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.env-focus {
+    background-color: var(--white);
+    border: 1px solid rgba(31, 77, 63, 0.14);
+    border-radius: 10px;
+    padding: 28px;
+    margin-bottom: 32px;
+}
+
+.env-focus-title {
+    font-size: 1.25rem;
+    color: var(--env-green);
+    margin-bottom: 16px;
+}
+
+.env-focus-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 32px;
+}
+
+.env-focus-list li {
+    position: relative;
+    padding-left: 26px;
+    font-size: 0.92rem;
+    color: var(--text-muted);
+}
+
+.env-focus-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--env-leaf);
+    box-shadow: 0 0 0 4px rgba(78, 155, 107, 0.18);
 }
 
 /* --- PALESTRAS E ATUAÇÃO --- */
@@ -613,7 +732,8 @@ a {
         grid-template-columns: 1fr;
     }
 
-    .talks-grid {
+    .talks-grid,
+    .env-grid {
         grid-template-columns: 1fr;
     }
 
@@ -628,6 +748,10 @@ a {
     .hero-title {
         font-size: 2.35rem;
     }
+
+    .env-heading {
+        font-size: 1.9rem;
+    }
 }
 
 @media (max-width: 560px) {
@@ -636,6 +760,11 @@ a {
     }
 
     .reading-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .env-focus-list,
+    .env-numbers {
         grid-template-columns: 1fr;
     }
 }
