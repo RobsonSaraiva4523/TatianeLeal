@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -17,6 +18,7 @@
             <a href="#" class="brand-logo">Tatiane Leal</a>
             <ul class="nav-menu">
                 <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#galeria">Fotos</a></li>
                 <li><a href="#saude-ambiental">Saúde Ambiental</a></li>
                 <li><a href="#palestras">Palestras</a></li>
                 <li><a href="#atendimento">Psicoterapia &amp; Mentoria</a></li>
@@ -27,27 +29,23 @@
         </div>
     </header>
 
-    <!-- HERO -->
-    <section class="hero-section">
-        <div class="container hero-grid">
-            <div>
+    <!-- HERO COM FOTO DE FUNDO -->
+    <section class="hero-section hero-fundo-foto">
+        <div class="hero-bg-layer" aria-hidden="true">
+            <img src="tatine6.jpg" alt="Foto da Professora Tatiane Leal">
+        </div>
+
+        <div class="container hero-conteudo">
+            <div class="hero-texto">
                 <span class="eyebrow eyebrow-light">Palestrante • Autora • Psicoterapeuta • Mentora</span>
                 <h1 class="hero-title">
                     Seu próximo capítulo <span class="hero-title-highlight">começa agora.</span>
                 </h1>
                 <p class="hero-subtitle">
-                    Palestras, clínica e mentoria que despertam coragem, clareza emocional e ação para pessoas, estudantes e equipes que querem ir além. [Ajuste esta frase com a promessa principal da professora.]
-                </p>
+                    Palestras, clínica e mentoria que despertam coragem, clareza emocional e ação para pessoas, estudantes e equipes que querem ir além.                                                                        
                 <div class="hero-actions">
                     <a href="#contato" class="btn btn-mustard">Convide para palestrar</a>
                     <a href="#meu-livro" class="btn btn-outline-light">Conheça o livro</a>
-                </div>
-            </div>
-
-            <div class="hero-photo-frame">
-                <div class="hero-photo-box">
-                    <img src="tatiane.jpg" alt="Foto da Professora Tatiane Leal">
-                    <span class="frame-hint"></span>
                 </div>
             </div>
         </div>
@@ -62,16 +60,41 @@
             </div>
             <div class="about-copy">
                 <p>
-                    [Conte aqui a trajetória da professora: de onde veio, o que a levou aos palcos, à sala de aula e à clínica, e qual transformação ela provoca em quem a ouve.]
-                </p>
+Tatiane Vilela Freitas Leal une a ciência ambiental ao desenvolvimento humano no esporte.
+Bióloga (Unimontes) e mestre em Ecologia (UFV), atua como Coordenadora de Vigilância em Saúde Ambiental na Secretaria de Saúde de Montes Claros (MG), protegendo a população por meio do monitoramento da água, do ar, do solo e da prevenção de desastres.                </p>
                 <p>
-                    [Segundo parágrafo: formação acadêmica, registro profissional, anos de experiência, tipos de público, mentorias e eventos em que já atuou.]
-                </p>
+Paralelamente, ao acompanhar a trajetória esportiva do filho, especializou-se em Neurociência, Inteligência Emocional e Psicologia do Esporte. Dessa união entre prática familiar e estudo, criou o Método MAPPA e escreveu o livro O Segredo do Atleta Vencedor, mostrando como o equilíbrio emocional e o apoio familiar são essenciais para formar campeões dentro e fora das competições.                </p>
             </div>
         </div>
     </section>
 
-    <!-- BIOLOGIA E SAÚDE AMBIENTAL (NOVA SEÇÃO) -->
+    <!-- GALERIA DE FOTOS -->
+    <section id="galeria" class="gallery-section">
+        <div class="container">
+            <span class="eyebrow eyebrow-coral">Em Ação</span>
+            <h2 class="section-heading">Palestras, eventos e momentos.</h2>
+
+            <div class="photo-mosaic">
+                <figure class="photo-item photo-featured">
+                    <img src="tatiane.jpg" alt="Profa. Tatiane Leal">
+                </figure>
+                <figure class="photo-item">
+                    <img src="tatiane2.jpg" alt="Profa. Tatiane Leal em palestra" loading="lazy">
+                </figure>
+                <figure class="photo-item">
+                    <img src="tatiane3.jpg" alt="Profa. Tatiane Leal em evento" loading="lazy">
+                </figure>
+                <figure class="photo-item">
+                    <img src="tatiane4.jpg" alt="Profa. Tatiane Leal autografando o livro" loading="lazy">
+                </figure>
+                <figure class="photo-item">
+                    <img src="tatiane5.jpg" alt="Profa. Tatiane Leal com o público" loading="lazy">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIOLOGIA E SAÚDE AMBIENTAL -->
     <section id="saude-ambiental" class="env-section">
         <div class="container">
             <div class="env-header">
@@ -79,6 +102,7 @@
                 <h2 class="env-heading">Ciência a serviço da vida e da saúde das pessoas.</h2>
                 <p class="env-lead">
                     Antes dos palcos e da clínica, existe a cientista. Bióloga, mestre em Ecologia e Coordenadora de Vigilância em Saúde Ambiental, Tatiane Vilela Freitas Leal une conhecimento científico, dedicação à pesquisa e cuidado com as pessoas. Sua trajetória mostra como a ciência pode ultrapassar os livros e transformar vidas e comunidades.
+                </p>
             </div>
 
             <div class="env-grid">
@@ -95,6 +119,7 @@
                     <h3>Coordenadora de Vigilância em Saúde Ambiental</h3>
                     <p>
                         Trabalha na coordenação de ações de prevenção e monitoramento de riscos ambientais à saúde.
+                    </p>
                 </article>
 
                 <article class="env-card">
@@ -109,10 +134,8 @@
             <div class="env-focus">
                 <h3 class="env-focus-title">Áreas de atuação</h3>
                 <ul class="env-focus-list">
-                    <li>[Área 1: ex.: monitoramento e vigilância ambiental]</li>
-                    <li>[Área 2: ex.: ações de educação em saúde]</li>
-                    <li>[Área 3: ex.: projetos, pesquisas e parcerias]</li>
-                    <li>[Área 4: ex.: capacitação de equipes]</li>
+                    <li>Coordenadora de Vigilância em Saúde Ambiental na Secretaria de Saúde de Montes Claros (MG).</li>
+                   
                 </ul>
             </div>
         </div>
@@ -127,20 +150,20 @@
             <div class="talks-grid">
                 <article class="talk-card">
                     <div class="card-bar bar-coral"></div>
-                    <h3>[Tema da palestra 1]</h3>
-                    <p>[Descreva em duas linhas o que o público leva desta palestra.]</p>
+                    <h3>Saúde mental no esporte</h3>
+                    <p>No esporte, a mente é o músculo mais importante: cuidar da saúde mental não é apenas evitar a derrota, é construir a base para qualquer grande vitória.</p>
                 </article>
 
                 <article class="talk-card">
                     <div class="card-bar bar-mustard"></div>
-                    <h3>[Tema da palestra 2]</h3>
-                    <p>[Descreva em duas linhas o que o público leva desta palestra.]</p>
+                    <h3>Saúde Ambiental na Prática: Cuidando do Meio Ambiente para Proteger a Vida</h3>
+                    <p>O meio ambiente não é apenas o lugar onde vivemos, é o reflexo direto da nossa saúde e do futuro que estamos construindo.</p>
                 </article>
 
                 <article class="talk-card">
                     <div class="card-bar bar-plum"></div>
-                    <h3>[Tema da palestra 3]</h3>
-                    <p>[Descreva em duas linhas o que o público leva desta palestra.]</p>
+                    <h3>O Segredo do Atleta Vencedor: Mentalidade, Disciplina e Superação</h3>
+                    <p>A verdadeira vitória começa muito antes da linha de chegada — ela é construída todos os dias na forma como preparamos a nossa mente.</p>
                 </article>
             </div>
         </div>
@@ -179,20 +202,16 @@
                 <div class="book-mockup">
                     <span class="book-mockup-top"><img src="capa.jpg" alt="Capa do livro O Segredo do Atleta Vencedor"></span>
                     <h3 class="book-mockup-title"></h3>
-                    <span class="book-mockup-author">Tatiane Leal</span>
                 </div>
             </div>
 
             <div class="book-info">
-                <span class="eyebrow eyebrow-light">Livro da Autora</span>
+                <span class="eyebrow eyebrow-light">Tatiane Leal</span>
                 <h2>O Segredo do Atleta Vencedor</h2>
                 <p>
-                    [Escreva a sinopse: do que o livro trata, a quem ele se destina e qual transformação o leitor encontra.]
+                    De Tatiane Vilela Freitas Leal, aborda como o apoio familiar e a inteligência emocional influenciam o desempenho e a formação de jovens atletas no esporte e na vida.
                 </p>
-                <p class="book-quote">
-                    [Opcional: trecho de resenha ou depoimento real de leitor.]
-                </p>
-                <a href="#contato" class="btn btn-coral">Quero meu exemplar</a>
+                <a href="https://www.editoraunisv.com.br/product-page/construindo-um-atleta-vencedor?srsltid=AY6E960zyQzkHX6QhMeis_z8qBxE8T8UKxg0EQ3PdaD4bOQDBjly5j4i" class="btn btn-coral" target="_blank" rel="noopener noreferrer">Quero meu exemplar</a>
             </div>
         </div>
     </section>
@@ -238,50 +257,25 @@
         </div>
     </section>
 
-    <!-- CHAMADA FINAL E CONTATO -->
+    <!-- CONTATO -->
     <section id="contato" class="cta-banner">
         <div class="container">
             <div class="cta-content">
                 <div>
-                    <h2>Leve a professora ao seu evento ou agende.</h2>
-                    <p class="cta-channels">[E-mail de contato] • [WhatsApp] • [Instagram]</p>
+                    <h2>Contato</h2>
+                    <p class="cta-channels">(38) 98403-7130</p>
+                    <p class="cta-channels">tatiane.leal@educaçao.mg.go</p>
                 </div>
-                <a href="#form-contato" class="btn btn-dark">Solicitar convite / contato</a>
             </div>
-
-            <form id="form-contato" class="contact-drawer" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso! Em breve entraremos em contato.');">
-                <div class="contact-form-grid">
-                    <div class="field">
-                        <label for="nome">Nome</label>
-                        <input type="text" id="nome" placeholder="Seu nome" required>
-                    </div>
-                    <div class="field">
-                        <label for="contato-retorno">E-mail ou WhatsApp</label>
-                        <input type="text" id="contato-retorno" placeholder="Seu contato" required>
-                    </div>
-                    <div class="field">
-                        <label for="interesse">Interesse</label>
-                        <select id="interesse">
-                            <option value="palestra">Convite para palestra</option>
-                            <option value="psicoterapia">Psicoterapia</option>
-                            <option value="mentoria">Mentoria</option>
-                            <option value="livro">Exemplar do livro</option>
-                        </select>
-                    </div>
-                </div>
-                <div class="field field-full">
-                    <label for="mensagem">Mensagem</label>
-                    <textarea id="mensagem" rows="3" placeholder="Conte brevemente sobre o evento, data, sessão ou mentoria..."></textarea>
-                </div>
-                <button type="submit" class="btn btn-coral">Enviar mensagem</button>
-            </form>
         </div>
     </section>
 
     <!-- RODAPÉ -->
     <footer class="site-footer">
-        <p>© 2026 [Nome da Professora] • Palestrante, autora, psicoterapeuta e mentora</p>
+        <p>© 2026 Tatiane Leal • Palestrante, autora, psicoterapeuta e mentora</p>
     </footer>
 
 </body>
 </html>
+
+
